@@ -16,3 +16,7 @@ wheels/
 # Caches
 .DS_Store
 
+# Data
+tmp/
+*.parquet
+
