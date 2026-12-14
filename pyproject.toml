@@ -1,0 +1,34 @@
+[project]
+name = "novaya-articles-analysis"
+version = "0.1.0"
+readme = "README.md"
+authors = [
+    { name = "Anna Loginova" },
+    { name = "Sofia Kopoteva" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "natasha>=1.6.0",
+    "nltk>=3.10.4",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pymorphy3>=2.0.6",
+    "torch>=2.15.0",
+    "tqdm>=4.70.1",
+    "transformers>=5.27.1",
+]
+
+
+[tool.ruff]
+target-version = "py313"
+line-length = 127
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+    "ruff>=0.17.7",
+]
