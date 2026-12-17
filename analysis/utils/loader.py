@@ -4,6 +4,12 @@ from typing import Any
 
 
 def load_article_from_file(fp: Path) -> tuple[dict[str, Any], str]:
+    """
+    Загружает из markdown-файла содержимое и разбирает его на yaml-шапку и основной контент
+
+    :param fp: путь к файлу
+    :return: словарь из yaml-шапки, основной текст
+    """
     with open(fp, "r", encoding="utf-8") as f:
         md_contents = f.read()
 
