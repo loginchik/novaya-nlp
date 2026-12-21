@@ -132,7 +132,6 @@ main {
     box-shadow: 5px -5px 10px rgb(89 164 187 / 0.26);;
 }
 
-
 .event-block h3 {
     font-size: var(--font-size-base);
 }
@@ -140,7 +139,13 @@ main {
 .event-block p.event-content {
     font-weight: normal;
     font-size: var(--font-size-base);
-    line-height: 1.1;
+    line-height: 1.2;
+}
+
+span.important-person {
+    text-decoration: underline wavy;
+    text-decoration-color: var(--heading-color);
+    text-decoration-thickness: 1px;
 }
 
 
