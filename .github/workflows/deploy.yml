@@ -5,6 +5,7 @@ on:
       - 'web/**'
       - '.github/workflows/deploy.yml'
     branches:
+      - web
       - main
   workflow_dispatch:
 
